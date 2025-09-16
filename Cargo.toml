@@ -1,0 +1,19 @@
+[package]
+name = "law-mcp"
+version = "0.0.1"
+authors = ["skanehira"]
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.5.42", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+reqwest = { version = "0.12", features = ["json","gzip","brotli","deflate","rustls-tls","stream"], default-features = false }
+tokio = { version = "1.39", features = ["macros","rt-multi-thread","io-std","signal"] }
+thiserror = "2.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt","env-filter"] }
+rust-mcp-sdk = { version = "0.6.3", default-features = false, features = ["server","macros","2025_06_18"] }
+url = "2"
+urlencoding = "2"
+async-trait = "0.1"
