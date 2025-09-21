@@ -5,7 +5,7 @@ authors = ["skanehira"]
 edition = "2024"
 
 [dependencies]
-clap = { version = "4.5.42", features = ["derive"] }
+clap = { version = "4.5.48", features = ["derive"] }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 reqwest = { version = "0.12", features = ["json","gzip","brotli","deflate","rustls-tls","stream"], default-features = false }
