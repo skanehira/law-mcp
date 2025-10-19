@@ -13,7 +13,7 @@ tokio = { version = "1.39", features = ["macros","rt-multi-thread","io-std","sig
 thiserror = "2.0"
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["fmt","env-filter"] }
-rust-mcp-sdk = { version = "0.6.3", default-features = false, features = ["server","macros","2025_06_18"] }
+rust-mcp-sdk = { version = "0.7.1", default-features = false, features = ["server","macros","2025_06_18"] }
 url = "2"
 urlencoding = "2"
 async-trait = "0.1"

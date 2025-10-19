@@ -1078,9 +1078,9 @@ dependencies = [
 
 [[package]]
 name = "rust-mcp-macros"
-version = "0.5.1"
+version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f2079014c2b3dfa82a2dafd203121d5a28929102c5e003bf8d8019a60fc17e0d"
+checksum = "b647a85c9da2eaf14e67d39cb067a8157a66bd2c0dc53ef1051a84f45edfae24"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1101,11 +1101,13 @@ dependencies = [
 
 [[package]]
 name = "rust-mcp-sdk"
-version = "0.6.3"
+version = "0.7.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "40acb5c1ee4f48c371dd35cef775b267eabc634573f053919eec0c34afc18bfe"
+checksum = "a20bd1096874616f499d9263224fa13d9cfa17c7d5e7589cf991a5a70625e71f"
 dependencies = [
  "async-trait",
+ "base64",
+ "bytes",
  "futures",
  "rust-mcp-macros",
  "rust-mcp-schema",
@@ -1115,13 +1117,14 @@ dependencies = [
  "thiserror",
  "tokio",
  "tracing",
+ "uuid",
 ]
 
 [[package]]
 name = "rust-mcp-transport"
-version = "0.5.1"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "307ca48118e5525e3a08785b8e41901bedfd02ecf7d67beeb2d4ab9384d27a7e"
+checksum = "8168dcbecc5638f3b43280874f5f2088c41d24650ce894c9165c37a117cbf2f9"
 dependencies = [
  "async-trait",
  "bytes",
@@ -1622,6 +1625,17 @@ name = "utf8parse"
 version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
+
+[[package]]
+name = "uuid"
+version = "1.18.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2f87b8aa10b915a06587d0dec516c282ff295b475d94abf425d62b57710070a2"
+dependencies = [
+ "getrandom 0.3.3",
+ "js-sys",
+ "wasm-bindgen",
+]
 
 [[package]]
 name = "valuable"
